@@ -1,4 +1,4 @@
 package interfaces;
-
-public class PricedItem {
+public interface PricedItem {
+    double calculatePrice();
 }
